@@ -4,10 +4,6 @@
 
 An academic computational physics project investigating Monte Carlo methods, statistical convergence, stochastic particle interactions and ion-solid interactions using probabilistic simulations.
 
-**Institution:** Nanyang Technological University  
-**Course:** PH3199 – Applied Physics Laboratory  
-**Completed:** October 2026
-
 ## Research Objectives
 
 - Investigate probability distributions and statistical convergence.
