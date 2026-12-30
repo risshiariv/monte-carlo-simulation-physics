@@ -53,18 +53,3 @@ Investigated the effects of initial particle energy, collision probability and e
 - Google Colab
 - SRIM/TRIM
 
-## Research Report
-
-[View the full research report](Monte_Carlo_Report.pdf)
-
-## Academic Attribution
-
-This investigation was completed as part of an Applied Physics laboratory module at NTU. Course-provided simulation code and SRIM/TRIM software were used alongside experimental analysis and interpretation.
-
-## Author
-
-Risshi Arivananthan
-
-Applied Physics | Second Major in Data Analytics
-
-Nanyang Technological University
